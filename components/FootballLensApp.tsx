@@ -311,7 +311,7 @@ function PersonalizeModal({ th, lang, prefs, setPrefs, onClose }: { th: Theme; l
           <div style={{ color: th.accent, fontSize: 11, fontWeight: 800, letterSpacing: 1, marginBottom: 10 }}>🌍 {t.yourNation}</div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
             {nations.map(n => (
-              <button key={n} onClick={() => setLocalNation(v => v === n ? '' : n)} style={{ background: localNation === n ? `${th.accent}22` : th.faint, border: `1px solid ${localNation === n ? th.accent : th.border}`, color: localNation === n ? th.accent : th.muted, padding: '5px 10px', borderRadius: 20, cursor: 'pointer', fontSize: 11, fontFamily: 'inherit', transition: 'all 0.2s' }}>{n}</button>
+              <button key={n} onClick={() => setLocalNation((v: string) => v === n ? '' : n)} style={{ background: localNation === n ? `${th.accent}22` : th.faint, border: `1px solid ${localNation === n ? th.accent : th.border}`, color: localNation === n ? th.accent : th.muted, padding: '5px 10px', borderRadius: 20, cursor: 'pointer', fontSize: 11, fontFamily: 'inherit', transition: 'all 0.2s' }}>{n}</button>
             ))}
           </div>
         </div>
